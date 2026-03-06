@@ -1,0 +1,6 @@
+<resources>
+    <color name="sm_primary">#1B4D3E</color>
+    <color name="sm_on_primary">#FFFFFF</color>
+    <color name="sm_background">#F5F3EE</color>
+    <color name="sm_on_background">#1E1D1A</color>
+</resources>
